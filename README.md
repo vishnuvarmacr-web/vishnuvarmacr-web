@@ -88,7 +88,7 @@ A collection of ideas, experiments and things I'm working on.
 - Artificial Intelligence and LLMs
 - Building and documenting software projects
 
-<h2 align="center">📊 GITHUB DASHBOARD</h2>
+<h2 align="center"> GITHUB DASHBOARD</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg">
