@@ -3,11 +3,7 @@
 
 <table>
 <tr>
-<td width="35%" align="center" valign="middle">
-<img src="./assets/Retro_Pixel_Portrait_in_Sunglasses__1_-removebg-preview.png"
-     width="350"
-     alt="Vishnu Varma Pixel Avatar">
-</td>
+
 
 <td align="left" valign="middle">
 
