@@ -72,6 +72,7 @@ A collection of ideas, experiments and things I'm working on.
 | 📅 College Planner | Exploring timetable, calendar and academic progress management. | _No public repository linked yet_ |
 | 🔬 Cytovision | AI-powered microscopy image analysis and cellular intelligence platform. | https://github.com/vishnuvarmacr-web/cytovision |
 | 👷 Jhara | A phone-first safety trainer for mine and factory workers in Jharkhand. | https://github.com/vishnuvarmacr-web/jhara |
+
 *Project names will become links when their public repositories are available.*
 
 <a id="currently-learning"></a>
