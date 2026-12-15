@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="#140A0B" stroke="#3A2022" stroke-width="2"/>
+<rect x="18" y="18" width="1164" height="224" rx="12" fill="#1D1012"/>
+<text x="35" y="58" fill="#E1141A" font-family="monospace" font-size="18" font-weight="bold">■ ABOUT  /  git log --graph</text>
+<path d="M48 94 V225" stroke="#E1141A" stroke-width="3" opacity=".7"/>
+<circle cx="48" cy="94" r="6" fill="#E1141A"/><text x="75" y="100" font-family="monospace" font-size="19" fill="#FBF3EC">HEAD -&gt; main : building practical software projects</text><circle cx="48" cy="128" r="6" fill="#E1141A"/><text x="75" y="134" font-family="monospace" font-size="19" fill="#FBF3EC">learning Python, AI engineering and core CS</text><circle cx="48" cy="162" r="6" fill="#E1141A"/><text x="75" y="168" font-family="monospace" font-size="19" fill="#FBF3EC">exploring cybersecurity and secure systems</text><circle cx="48" cy="196" r="6" fill="#E1141A"/><text x="75" y="202" font-family="monospace" font-size="19" fill="#FBF3EC">CSE student focused on learning by building</text>
+</svg>

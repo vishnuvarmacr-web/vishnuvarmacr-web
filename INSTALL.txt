@@ -1,0 +1,1 @@
+Copy README.md and the entire assets/ folder into the root of your profile repository. The README intentionally contains no profile portrait/photo. It references the existing GitHub dashboard SVGs in assets/overview.*, contributions.*, and languages.*; keep those files from your current repository if they exist. The new visual card SVGs are included here.

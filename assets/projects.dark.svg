@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<rect x="1" y="1" width="1198" height="248" rx="18" fill="#140A0B" stroke="#3A2022" stroke-width="2"/>
+<rect x="18" y="18" width="1164" height="214" rx="12" fill="#1D1012"/>
+<text x="35" y="58" fill="#E1141A" font-family="monospace" font-size="18" font-weight="bold">■ PROJECTS  /  git log --graph</text>
+<path d="M48 94 V215" stroke="#E1141A" stroke-width="3" opacity=".7"/>
+<circle cx="48" cy="94" r="6" fill="#E1141A"/><text x="75" y="100" font-family="monospace" font-size="19" fill="#FBF3EC">CYTOVISION  -  computer vision and cell analysis</text><circle cx="48" cy="128" r="6" fill="#E1141A"/><text x="75" y="134" font-family="monospace" font-size="19" fill="#FBF3EC">JARVIS  -  voice assistant and desktop automation</text><circle cx="48" cy="162" r="6" fill="#E1141A"/><text x="75" y="168" font-family="monospace" font-size="19" fill="#FBF3EC">ParkWise  -  intelligent parking recommendation</text><circle cx="48" cy="196" r="6" fill="#E1141A"/><text x="75" y="202" font-family="monospace" font-size="19" fill="#FBF3EC">College Planner  -  academic timetable companion</text>
+</svg>
